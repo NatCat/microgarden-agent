@@ -1,0 +1,18 @@
+#!/bin/bash
+# Setup script for environment variables
+# Copy this file to setup_env.sh and add your actual API key
+
+export GROQ_API_KEY="your-groq-api-key-here"
+export ENV="dev"
+export LLM_MODEL="llama-3.3-70b-versatile"
+export FRONTEND_ORIGIN="http://localhost:4321"
+
+echo "✅ Environment variables set:"
+echo "  - GROQ_API_KEY: Set"
+echo "  - ENV: $ENV"
+echo "  - LLM_MODEL: $LLM_MODEL"
+echo "  - FRONTEND_ORIGIN: $FRONTEND_ORIGIN"
+echo ""
+echo "To use these in your current shell, run:"
+echo "  source backend/setup_env.sh"
+
