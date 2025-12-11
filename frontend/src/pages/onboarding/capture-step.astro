@@ -1,0 +1,11 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import CaptureStepScreen from '../../components/onboarding/CaptureStepScreen';
+
+const step = parseInt(Astro.url.searchParams.get('step') || '1', 10);
+---
+
+<Layout title="Capture Step - Micro-Jardin Agent">
+  <CaptureStepScreen client:load step={step} />
+</Layout>
+
