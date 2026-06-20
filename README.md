@@ -1,6 +1,6 @@
 # AI Micro-Garden Planner
 
-A production-ready full-stack web application that uses AI to help users plan their micro-gardens. The app analyzes balcony size, orientation, sunlight, and plant preferences to generate optimized layouts and weekly care calendars.
+A full-stack web application that uses AI to help users plan their micro-gardens. The app analyzes balcony size, orientation, sunlight, and plant preferences to generate optimized layouts and weekly care calendars.
 
 ## 🎯 Features
 
